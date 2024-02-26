@@ -1,1 +1,1 @@
-b
+UML Class Diagram: https://github.com/davidhanna123/SmartStudyScheduler/wiki/Project-UML-Diagram
