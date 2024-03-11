@@ -1,3 +1,5 @@
+**ITR2 Plan changes, Details of feature implementation Timeline, and Issues Encountered**
+
 Changes in iteration 2 deliverables and extending the introduction of new features:
 		- Issues Encountered:
 			1. Database operation methods were faulty in different ways depending on each person's device. -Fully Resolved
