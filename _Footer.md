@@ -21,3 +21,7 @@ Changes in iteration 2 deliverables and extending the introduction of new featur
 	Features that were fully or almost fully implemented:
 		- UI and database integration of reminders
 		- UI and database integration of time related classes and events
+
+
+
+ITR 3 Updates and Changes:
