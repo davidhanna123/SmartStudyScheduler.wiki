@@ -24,4 +24,4 @@ Changes in iteration 2 deliverables and extending the introduction of new featur
 
 
 
-ITR 3 Updates and Changes:
+ITR 3 Updates and Changes
