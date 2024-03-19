@@ -1,4 +1,4 @@
-Follow the following format for each bug: 
+Use the following format for each bug: 
 
 Problem report number
 * Who does this code concern: 
