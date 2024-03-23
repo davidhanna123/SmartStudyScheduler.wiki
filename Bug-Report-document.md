@@ -32,7 +32,7 @@ Yadon
 • Date Reported: 2024/03/23
 • Program Name: Event Scheduling Logic
 • Release Number: 1
-• Version: 1.0
+• Version: (build)
 • Configurations: Java Application Environment
 • Report Type: Coding Bug
 • Can Reproduce: Yes
