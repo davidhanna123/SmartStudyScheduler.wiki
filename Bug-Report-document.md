@@ -23,8 +23,7 @@ Problem report number
 
 ### Yadon
 
-### Kamil
-• Problem Report Number:  1
+• Problem Report Number: kg1
 • Who does this code concern: Yadon (Event scheduling Functionality) 
 • Reported By:  Kamil Ginyatov
 • Date Reported: 2024/03/23
@@ -41,14 +40,14 @@ Problem report number
 
 • Problem Description and How to Reproduce it:
 
-• (yk1) Redundant Null Check: The condition “if(minEventDate.getValue() == null || minEventDate.getValue() == null)” checks minEventDate.getValue() twice instead of checking both minEventDate.getValue() and maxEventDate.getValue(). 
+• (kg1) Redundant Null Check: The condition “if(minEventDate.getValue() == null || minEventDate.getValue() == null)” checks minEventDate.getValue() twice instead of checking both minEventDate.getValue() and maxEventDate.getValue(). 
 Steps to fix it: 
 Leave maxEventDate as null and set minEventDate
-• (yk2) Date and Time Comparison Logic: The logic is correct for identifying when the max date is before the min date but does not check for scenarios where the dates are the same but the end time is before the start time. 
+• (kg2) Date and Time Comparison Logic: The logic is correct for identifying when the max date is before the min date but does not check for scenarios where the dates are the same but the end time is before the start time. 
 Steps to fix it: 
 Set minEventDate and maxEventDate to the same value
 Set end time earlier than the start time
-• (yk3) Potential Infinite Loop: If a suitable time slot is not found, the loop will keep looking for the spot which doesn't exist.   
+• (kg3) Potential Infinite Loop: If a suitable time slot is not found, the loop will keep looking for the spot which doesn't exist.   
 Steps to fix it: 
 Provide conditions that make it impossible to schedule the event within the given criteria
 
@@ -61,6 +60,9 @@ Provide conditions that make it impossible to schedule the event within the give
 • Status: Open
 • Resolution: The project manager owns this
 • Resolved by: Not Yet
+
+
+### Kamil
 
 Problem report number: yk1
 • Who does this code concern: Kamil
