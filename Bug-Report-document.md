@@ -39,27 +39,62 @@ Problem report number
 • Key words: Null check, date comparison, time comparison, infinite loop
 
 • Problem Description and How to Reproduce it:
-
-• (kg1) Redundant Null Check: The condition “if(minEventDate.getValue() == null || minEventDate.getValue() == null)” checks minEventDate.getValue() twice instead of checking both minEventDate.getValue() and maxEventDate.getValue(). 
+• Redundant Null Check: The condition “if(minEventDate.getValue() == null || minEventDate.getValue() == null)” checks minEventDate.getValue() twice instead of checking both minEventDate.getValue() and maxEventDate.getValue(). 
 Steps to fix it: 
 Leave maxEventDate as null and set minEventDate
-• (kg2) Date and Time Comparison Logic: The logic is correct for identifying when the max date is before the min date but does not check for scenarios where the dates are the same but the end time is before the start time. 
-Steps to fix it: 
-Set minEventDate and maxEventDate to the same value
-Set end time earlier than the start time
-• (kg3) Potential Infinite Loop: If a suitable time slot is not found, the loop will keep looking for the spot which doesn't exist.   
-Steps to fix it: 
-Provide conditions that make it impossible to schedule the event within the given criteria
-
-• Suggested Fix: 
-Correct the redundant null check to ensure that both ‘minEventDate’ and ‘maxEventDate’ are evaluated. 
-Implement a time comparison check for same-day event scheduling and ensure the event duration fits within the available time. 
-Provide conditions that make it impossible to schedule the event within the given criteria and stop the loop
-
-
 • Status: Open
 • Resolution: The project manager owns this
 • Resolved by: Not Yet
+
+• Problem Report Number: kg2
+• Who does this code concern: Yadon (Event scheduling Functionality) 
+• Reported By:  Kamil Ginyatov
+• Date Reported: 2024/03/23
+• Program Name: Event Scheduling Logic
+• Release Number: 1
+• Version: (build)
+• Configurations: Java Application Environment
+• Report Type: Coding Bug
+• Can Reproduce: Yes
+• Severity: Medium
+• Priority: High
+• Problem Summary: Logical errors when auto-scheduling 
+• Key words: event scheduling, iteration over dates, boundaries check
+
+• Problem Description and How to Reproduce it:
+• The code which is designed to set up events doesn't work right if the start and end dates are in different months or years. It looks like it only checks within the same month and year. This means if you try to schedule an event that begins in one month and ends in the next or over the new year, it won't schedule properly. 
+Steps to fix it: 
+Change the code so it can handle events that go from one month to another or from one year to the next. It should look at every day between the start and end date, even if those dates are in different months or years, to make sure the event can be scheduled for the correct times. 
+• Status: Open
+• Resolution: The project manager owns this
+• Resolved by: Not Yet
+
+• Problem Report Number: kg3
+• Who does this code concern: Yadon (Event scheduling Functionality) 
+• Reported By:  Kamil Ginyatov
+• Date Reported: 2024/03/23
+• Program Name: Event Scheduling Logic
+• Release Number: 1
+• Version: (build)
+• Configurations: Java Application Environment
+• Report Type: Coding Bug
+• Can Reproduce: Yes
+• Severity: Medium
+• Priority: Medium
+• Problem Summary: Potential Infinite loop 
+• Key words: time slot search, infinite loop
+• Potential Infinite Loop: If a suitable time slot is not found, the loop will keep looking for the spot which doesn't exist.   
+Steps to fix it: 
+Provide conditions that make it impossible to schedule the event within the given criteria
+• Status: Open
+• Resolution: The project manager owns this
+• Resolved by: Not Yet
+
+• Suggested Fix: 
+- Correct the redundant null check to ensure that both ‘minEventDate’ and ‘maxEventDate’ are evaluated. 
+- Change the code so it can handle events that go from one month to another or from one year to the next. It should look at every day between the start and end date, even if those dates are in different months or years, to make sure the event can be scheduled for the correct times. 
+- Provide conditions that make it impossible to schedule the event within the given criteria and stop the loop
+
 
 
 ### Kamil
