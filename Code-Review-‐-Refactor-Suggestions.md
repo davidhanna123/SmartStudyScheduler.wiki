@@ -6,12 +6,12 @@ Use the following format:
 **Issue Description**:
 **Suggested Solution**:
 
-Yadon
+### Yadon
 
-Kamil
+### Kamil
 
-Dursen
+### Dursen
 
-Jonah
+### Jonah
 
-David
+### David
