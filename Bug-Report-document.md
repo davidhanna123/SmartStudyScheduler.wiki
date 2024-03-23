@@ -46,11 +46,11 @@ Yadon
 • (yk1) Redundant Null Check: The condition “if(minEventDate.getValue() == null || minEventDate.getValue() == null)” checks minEventDate.getValue() twice instead of checking both minEventDate.getValue() and maxEventDate.getValue(). 
 Steps to fix it: 
 Leave maxEventDate as null and set minEventDate
-• (yk1) Date and Time Comparison Logic: The logic is correct for identifying when the max date is before the min date but does not check for scenarios where the dates are the same but the end time is before the start time. 
+• (yk2) Date and Time Comparison Logic: The logic is correct for identifying when the max date is before the min date but does not check for scenarios where the dates are the same but the end time is before the start time. 
 Steps to fix it: 
 Set minEventDate and maxEventDate to the same value
 Set end time earlier than the start time
-• (yk1) Potential Infinite Loop: If a suitable time slot is not found, the loop will keep looking for the spot which doesn't exist.   
+• (yk3) Potential Infinite Loop: If a suitable time slot is not found, the loop will keep looking for the spot which doesn't exist.   
 Steps to fix it: 
 Provide conditions that make it impossible to schedule the event within the given criteria
 
