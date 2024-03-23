@@ -1,24 +1,23 @@
 Use the following format for each bug: 
 
 Problem report number
-* **Who does this code concern**: 
+• **Who does this code concern**: 
 • **Reported by**:
 • **Date reported**:
 • **Program (or component) name**:
 • **Release number**:
 • **Version (build) identifier**:
-* **Configuration(s): HW and SW configurations**:
-• **Report type: e.g., coding, design issue, etc.**:
-• **Can reproduce: yes / no / sometimes / unknown.**:
-• **Severity: assigned by tester.**:
+• **Configuration(s)**: HW and SW configurations
+• **Report type**: e.g., coding, design issue, etc.
+• **Can reproduce**: yes / no / sometimes / unknown.
+• **Severity**: assigned by tester. Low/Medium/High/Very High
 • **Priority: assigned by devs/proj. manager.**:
-• **Problem summary: 1-line**:
+• **Problem summary**: 1-line
 • **Key words**:
 • **Problem description and how to reproduce it**: 
-* **Suggested fix**:
-• **Status: Tester fills this in. Open / closed / resolved**:
-• **Resolution: project manager owns this**:
-*  **pending/fixed/Cannot reproduce/Duplicate/etc.**:
+• **Suggested fix**:
+• **Status**: Tester fills this in. Open / closed / resolved
+• **Resolution: project manager owns this**: pending/fixed/Cannot reproduce/Duplicate/etc.
 • **Resolved by: Name or Not Yet**:
 
 
@@ -63,9 +62,117 @@ Provide conditions that make it impossible to schedule the event within the give
 • Resolution: The project manager owns this
 • Resolved by: Not Yet
 
+Problem report number: yk1
+• Who does this code concern: Kamil
+• Reported by: Yadon Kassahun
+• Date reported: 3/22/2024
+• Program (or component) name: Reminder adding
+• Release number: itr1
+• Version (build) identifier: itr1 
+• Configuration(s): Operating System: Windows 10 or 11 (64-bit) or macOS / Java Development Environment: JDK 11 / Integrated Development Environment: IntelliJ IDEA / Eclipse IDE / JavaFX Library: JavaFX SDK 11 / Database System: PostgreSQL / Web Browser: Google Chrome (Version 98) / Testing Tools: JUnit / TestFX / Version Control System: Git / Build and Dependency Management: Apache Maven / Gradle
+• Report type: Unconsidered UI interaction case
+• Can reproduce: yes
+• Severity: Medium
+• Priority: High
+• Problem summary: The expected input for the time offset is an integer so string inputs throw exceptions.
+• Key words: Unexpected input, String, Integer, Case, throws exception
+• Problem description and how to reproduce it: Click on Add Event, Click on Add Reminder, Enter String for the title, a string for the description, choose a date and a time, enter a string of letters for the offset, and click on Save Reminder. This will throw an exception.
+Suggested fix: Create an if else statement at the beginning of the event handler method for the Save Reminder button. Check the type of the input and display an error message on the GUI if the input is a string. 
+
+• Status: Open
+• Resolution: project manager owns this pending/fixed/Cannot reproduce/Duplicate/etc.
+• Resolved by: Name or Not Yet
+
+Problem report number: yk2
+• Who does this code concern: Kamil
+• Reported by: Yadon Kassahun 
+• Date reported: 3/22/2024
+• Program (or component) name: Reminder adding
+• Release number: itr1
+• Version (build) identifier: itr1 
+• Configuration(s): Operating System: Windows 10 or 11 (64-bit) or macOS / Java Development Environment: JDK 11 / Integrated Development Environment: IntelliJ IDEA / Eclipse IDE / JavaFX Library: JavaFX SDK 11 / Database System: PostgreSQL / Web Browser: Google Chrome (Version 98) / Testing Tools: JUnit / TestFX / Version Control System: Git / Build and Dependency Management: Apache Maven / Gradle
+• Report type: Unconsidered UI interaction case
+• Can reproduce: yes
+• Severity: Medium
+• Priority: High
+• Problem summary: Clicking on Save Reminder without filling in any of the input boxes throws an exception which is not handled.
+Key words: Unexpected input, no Input, Case, throws exception
+• Problem description and how to reproduce it: Click on Add Event, click on Add Reminder, leave all the fields on the new window empty and click on Save Reminder.
+• Suggested fix: Create an if else statement at the beginning of the event handler method for the Save Reminder button. Check if the offset input is null and show an error message accordingly when Save Reminder is clicked.
+
+
+• Status: Open
+• Resolution: project manager owns this pending/fixed/Cannot reproduce/Duplicate/etc.
+• Resolved by: Name or Not Yet
+
+Problem report number: yk3
+• Who does this code concern: Kamil
+• Reported by: Yadon Kassahun 
+• Date reported: 3/22/2024
+• Program (or component) name: Reminder adding
+• Release number: itr1
+• Version (build) identifier: itr1 
+• Configuration(s): Operating System: Windows 10 or 11 (64-bit) or macOS / Java Development Environment: JDK 11 / Integrated Development Environment: IntelliJ IDEA / Eclipse IDE / JavaFX Library: JavaFX SDK 11 / Database System: PostgreSQL / Web Browser: Google Chrome (Version 98) / Testing Tools: JUnit / TestFX / Version Control System: Git / Build and Dependency Management: Apache Maven / Gradle
+• Report type: Unconsidered UI interaction case
+• Can reproduce: yes
+• Severity: Medium
+• Priority: High
+• Problem summary: The expected input for the time offset is an integer and string inputs throw exceptions when the input is null (when the user leaves it blank).
+• Key words: Unexpected input, null input, no input, Case, throws exception 
+• Problem description and how to reproduce it: Click on Add Event, Click on Add Reminder, Enter String for the title, a string for the description, choose a date and a time, enter a string of letters for the offset, and click on Save Reminder
+• Suggested fix: Create an if else statement at the beginning of the event handler method for the Save Reminder button. Check the type of the input and show an error message accordingly when Save Reminder is clicked. 
+
+• Status: Open
+• Resolution: project manager owns this pending/fixed/Cannot reproduce/Duplicate/etc.
+• Resolved by: Name or Not Yet
 
 ### Dursen
 
 ### Jonah
 
 ### David
+
+Problem report number: yk4
+• Who does this code concern: David
+• Reported by: Yadon Kassahun 
+• Date reported: 3/23/2024
+• Program (or component) name: Repeating event adding
+• Release number: itr2
+• Version (build) identifier: itr2 
+• Configuration(s): Operating System: Windows 10 or 11 (64-bit) or macOS / Java Development Environment: JDK 11 / Integrated Development Environment: IntelliJ IDEA / Eclipse IDE / JavaFX Library: JavaFX SDK 11 / Database System: PostgreSQL / Web Browser: Google Chrome (Version 98) / Testing Tools: JUnit / TestFX / Version Control System: Git / Build and Dependency Management: Apache Maven / Gradle
+• Report type: Unconsidered logical database operation issue
+• Can reproduce: yes
+• Severity: Very High
+• Priority: Very High
+• Problem summary: The repeating events database adding method in DBops does not account for overlaps of events in the database and the first version(first week’s version) of the repeating event to be added.
+• Key words: Overlapping, first day, similar dates and times
+• Problem description and how to reproduce it: Click on Add Event, enter a title and description, choose a specific time frame, choose a specific day, choose 0 as the repeat rate, click Finish. Click Add Event again, choose 3 as the repeat rate and enter a different title and description but keep the times and date the same. Click Finish. Check the database and you will see an overlap of two events.
+Suggested fix: Go through the events of the database and check if the time and date of the event that is going to be added overlaps with any of the times and dates of each event and display an error message if there is an overlap. (tip: The get all events method from the DBops interface can be used to fetch all the events from the database). 
+
+• Status: Open
+• Resolution: project manager owns this pending/fixed/Cannot reproduce/Duplicate/etc.
+• Resolved by: Name or Not Yet
+
+Problem report number: yk5
+• Who does this code concern: David
+• Reported by: Yadon Kassahun 
+• Date reported: 3/23/2024
+• Program (or component) name: Repeating event adding
+• Release number: itr2
+• Version (build) identifier: itr2 
+• Configuration(s): Operating System: Windows 10 or 11 (64-bit) or macOS / Java Development Environment: JDK 11 / Integrated Development Environment: IntelliJ IDEA / Eclipse IDE / JavaFX Library: JavaFX SDK 11 / Database System: PostgreSQL / Web Browser: Google Chrome (Version 98) / Testing Tools: JUnit / TestFX / Version Control System: Git / Build and Dependency Management: Apache Maven / Gradle
+• Report type: Unconsidered logical database operation issue
+• Can reproduce: yes
+• Severity: Very High
+• Priority: Very High
+• Problem summary: The repeating events database adding method in DBops does not account for overlaps of events in the database and the repeating versions of the repeating event to be added(the events in the following weeks).
+• Key words: Overlapping, repeating days, similar dates and times
+• Problem description and how to reproduce it: Click on Add Event, enter a title and description, choose a specific time frame, choose a specific day, choose 0 as the repeat rate, click Finish. Click Add Event again, choose 3 as the repeat rate, choose a day that is exactly a week before the previously added event as the day and enter a different title and description but keep the times and date the same. Click Finish. Check the database and you will see an overlap of two events.
+• Suggested fix: In the database adding method, go through the events of the database and check if the time and date of all the repeating versions of the event that is going to be added overlaps with any of the times and dates of each event in the database and display an error message if there is an overlap. (tip: The get all events method from the DBops interface can be used to fetch all the events from the database). 
+
+• Status: Open
+• Resolution: project manager owns this pending/fixed/Cannot reproduce/Duplicate/etc.
+• Resolved by: Name or Not Yet
+
+
+
