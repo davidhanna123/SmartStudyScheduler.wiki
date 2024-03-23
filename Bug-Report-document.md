@@ -64,8 +64,8 @@ Provide conditions that make it impossible to schedule the event within the give
 • Resolved by: Not Yet
 
 
-Dursen
+### Dursen
 
-Jonah
+### Jonah
 
-David
+### David
