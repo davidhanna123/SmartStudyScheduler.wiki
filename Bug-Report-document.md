@@ -95,6 +95,26 @@ Provide conditions that make it impossible to schedule the event within the give
 - Change the code so it can handle events that go from one month to another or from one year to the next. It should look at every day between the start and end date, even if those dates are in different months or years, to make sure the event can be scheduled for the correct times. 
 - Provide conditions that make it impossible to schedule the event within the given criteria and stop the loop
 
+• Problem report number: jo1 
+• Who does the code concern: Yadon
+• Reported by: Jonah Ottini
+• Date reported: 2024/03/22
+• Program name: Event adding
+• Release number: itr1
+• Version identifier: itr1 
+• Configuration(s): Java Application Enviorment
+• Report type: design issue
+• Can reproduce: yes
+• Severity: Medium. 
+• Priority: Medium
+• Problem summary: Starting time and duration are only able to be added in hour. No option to add minutes.
+• Key words: Event adding, starting time, duration
+
+• Problem description and how to reproduce it: Because there is only an int option for starting time and duration of events, they are only able to be created using an hour for both fields. 
+• Suggested fix: Use the minuteModifier class in the business logic to add a minute modifier option for events. 
+• Status: Open
+• Resolution: 
+• Resolved by: Not yet
 
 
 ### Kamil
