@@ -102,7 +102,7 @@ Provide conditions that make it impossible to schedule the event within the give
 • Program name: Event adding
 • Release number: itr1
 • Version identifier: itr1 
-• Configuration(s): Java Application Enviorment
+• Configuration(s): Java Application Environment
 • Report type: design issue
 • Can reproduce: yes
 • Severity: Medium. 
