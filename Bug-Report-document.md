@@ -42,9 +42,9 @@ Problem report number
 • Redundant Null Check: The condition “if(minEventDate.getValue() == null || minEventDate.getValue() == null)” checks minEventDate.getValue() twice instead of checking both minEventDate.getValue() and maxEventDate.getValue(). 
 Steps to fix it: 
 Leave maxEventDate as null and set minEventDate
-• Status: Open
-• Resolution: The project manager owns this
-• Resolved by: Not Yet
+• Status: Closed
+• Resolution: Suggestion followed.
+• Resolved by: Yadon Kassahun
 
 • Problem Report Number: kg2
 • Who does this code concern: Yadon (Event scheduling Functionality) 
@@ -65,9 +65,9 @@ Leave maxEventDate as null and set minEventDate
 • The code which is designed to set up events doesn't work right if the start and end dates are in different months or years. It looks like it only checks within the same month and year. This means if you try to schedule an event that begins in one month and ends in the next or over the new year, it won't schedule properly. 
 Steps to fix it: 
 Change the code so it can handle events that go from one month to another or from one year to the next. It should look at every day between the start and end date, even if those dates are in different months or years, to make sure the event can be scheduled for the correct times. 
-• Status: Open
-• Resolution: The project manager owns this
-• Resolved by: Not Yet
+• Status: Closed
+• Resolution: Suggestion followed. Two more methods were created to take those two unconsidered cases into account.
+• Resolved by: Yadon Kassahun 
 
 • Problem Report Number: kg3
 • Who does this code concern: Yadon (Event scheduling Functionality) 
@@ -86,9 +86,9 @@ Change the code so it can handle events that go from one month to another or fro
 • Potential Infinite Loop: If a suitable time slot is not found, the loop will keep looking for the spot which doesn't exist.   
 Steps to fix it: 
 Provide conditions that make it impossible to schedule the event within the given criteria
-• Status: Open
-• Resolution: The project manager owns this
-• Resolved by: Not Yet
+• Status: Closed
+• Resolution: Error was not replicable. I am assuming this was an issue due to how the user interacted with the ui. Please give more details if you encounter this again.
+• Resolved by: Yadon Kassahun
 
 • Suggested Fix: 
 - Correct the redundant null check to ensure that both ‘minEventDate’ and ‘maxEventDate’ are evaluated. 
