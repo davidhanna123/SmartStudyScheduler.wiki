@@ -30,6 +30,7 @@ Features and functionalities that were supposed to be finalized for this iterati
 - Event Rescheduling
 - Automatic event adding
 - Extra features for adding, removing and editing events
+
 Features that were pushed to next iteration:
 - Event Rescheduling
 - Automatic Event Adding
