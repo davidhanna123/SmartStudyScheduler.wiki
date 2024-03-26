@@ -44,6 +44,7 @@ Features that were fully or almost fully implemented:
 - UI and database integration of time related classes and events
 
 
+![image](https://github.com/davidhanna123/SmartStudyScheduler/assets/127888836/50ff55d6-df5e-457d-9dbc-cecca2213ad8)
 
 
 _**ITR 3 Updates and Changes**_
