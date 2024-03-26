@@ -1,4 +1,4 @@
-ITR 1 Design Process Changed For Our Project:
+_**ITR 1 Design Process Changed For Our Project:**_
 
 The main features of our project focused heavily on the algorithm that would be used to schedule events. Therefore, we decided to devote most of our time to the business logic for ITR 1. Out of the 5 features that we had to implement, the business logic for Home Page viewing, Reminder Notifications, and adding Homeworks and Assignments were fully implemented. The algorithm for adding repeating events on the other hand was implemented, but not pushed to make sure other features like event adding were 100% functional. The progress of the project up to ITR-1 is roughly as follows:
 
@@ -14,7 +14,7 @@ Business Logic Fully Implemented for:
 - Event Adding implemented instead of repeating event adding
 
 
-**ITR2 Plan changes, Details of feature implementation Timeline, and Issues Encountered**
+_**ITR2 Plan changes, Details of feature implementation Timeline, and Issues Encountered**_
 
 Changes in iteration 2 deliverables and extending the introduction of new features:
 - Issues Encountered:
