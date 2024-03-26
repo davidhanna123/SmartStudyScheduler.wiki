@@ -17,7 +17,7 @@ Business Logic Fully Implemented for:
 **ITR2 Plan changes, Details of feature implementation Timeline, and Issues Encountered**
 
 Changes in iteration 2 deliverables and extending the introduction of new features:
-		- Issues Encountered:
+                * Issues Encountered:
 			1. Database operation methods were faulty in different ways depending on each person's device. -Fully Resolved
 			2. Relationship between Year, Month, Day, and Hour classes required complex Object Relational Mapping tools that would have taken a lot of 			time to integrate with the project. We got by most of these issues by redesigning the main parts of the business logic. -Partially Resolved.
 			3. Redesigning the business logic prevented us from implementing one of the features that were supposed to be added in this iteration. 				Automatic event adding was not implemented as the business logic had to be redesigned to allow for consistent database related operations. 				- Resolved by extending the introduction of some features to next iterations. 
