@@ -14,6 +14,7 @@ Business Logic Fully Implemented for:
 - Event Adding implemented instead of repeating event adding
 
 
+
 _**ITR2 Plan changes, Details of feature implementation Timeline, and Issues Encountered**_
 
 Changes in iteration 2 deliverables and extending the introduction of new features:
@@ -43,4 +44,5 @@ Features that were fully or almost fully implemented:
 
 
 
-ITR 3 Updates and Changes
+
+_**ITR 3 Updates and Changes**_
